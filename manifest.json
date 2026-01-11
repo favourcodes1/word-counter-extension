@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Word Analyzer",
+  "version": "1.1",
+  "description": "Analyze word count, character count, and reading time of any webpage or selected text.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"]
+}

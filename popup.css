@@ -1,0 +1,45 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  width: 260px;
+  padding: 15px;
+  background: #f9fafb;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.stats {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.stats p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.hint {
+  font-size: 11px;
+  color: #555;
+  text-align: center;
+  margin-top: 6px;
+}
